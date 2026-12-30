@@ -16,7 +16,11 @@ Failover Test Center is intended to help administrators prepare a resilience exe
 
 ## Current public preview
 
-This repository contains an original generic methodology and fictional assessment example, not a customer failover script or a supported executable. The full source requires dedicated confidentiality, redistribution-rights and security review. No live failover, system change or platform acceptance is claimed.
+This repository contains an original generic methodology, fictional examples and a standalone offline readiness assessor, not a customer failover script or a supported live executable. The full source requires dedicated confidentiality, redistribution-rights and security review. No live failover, system change or platform acceptance is claimed.
+
+### Run the offline assessor
+
+The [source module](failover_assess.py) evaluates synthetic evidence against a strict checklist without operating infrastructure. See [documentation](README-OFFLINE.md), [synthetic fixture](readiness.synthetic.json), and [27 automated tests](test_failover_assess.py), passed on Linux. No outcome authorizes or executes a failover.
 
 ### Synthetic readiness worksheet
 
@@ -47,14 +51,14 @@ The sample has no operational targets or real test outcomes. It deliberately kee
 
 ## Publication and security
 
-Original documents and fictional examples are Apache-2.0. Full source publication requires a clean release tree, redistributable dependencies, privacy and security checks, and independently reviewable platform acceptance. Do not post real system evidence or sensitive information in public issues.
+Original source, documents and fictional examples are Apache-2.0. Full source publication requires a clean release tree, redistributable dependencies, privacy and security checks, and independently reviewable platform acceptance. Do not post real system evidence or sensitive information in public issues.
 
 ## Deutsch
 
-Failover Test Center unterstützt die strukturierte Vorbereitung und Dokumentation von Wiederanlauftests. Dieses öffentliche Repository enthält ausschließlich allgemeine Dokumentation und fiktive Beispiele. Es führt keinen Failover aus.
+Failover Test Center unterstützt die strukturierte Vorbereitung und Dokumentation von Wiederanlauftests. Dieses öffentliche Repository enthält allgemeine Dokumentation, fiktive Beispiele und ein eigenständiges Offline-Prüfmodul. Es führt keinen Failover aus.
 
 ## Türkçe
 
-Failover Test Center, altyapı dayanıklılığı ve geri dönüş testlerinin planlanması ve belgelenmesi için geliştirilir. Bu depo genel dokümantasyon ve sentetik örnek içerir; canlı sistemde değişiklik yapmaz.
+Failover Test Center, altyapı dayanıklılığı ve geri dönüş testlerinin planlanması ve belgelenmesi için geliştirilir. Bu depo genel dokümantasyon, sentetik örnek ve bağımsız çevrimdışı değerlendirme aracı içerir; canlı sistemde değişiklik yapmaz.
 
 Maintainer: Baran Cennet. No vendor affiliation is implied.

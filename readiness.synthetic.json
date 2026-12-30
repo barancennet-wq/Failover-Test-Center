@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "scenario_id": "DEMO-001",
+  "synthetic": true,
+  "as_of": "2026-01-20T12:00:00Z",
+  "checks": {
+    "preconditions_reviewed": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E001"
+    },
+    "backup_verified": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E002"
+    },
+    "restore_tested": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E003"
+    },
+    "redundancy_confirmed": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E004"
+    },
+    "rollback_plan_reviewed": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E005"
+    },
+    "failover_test_reviewed": {
+      "status": "pass",
+      "reviewed_at": "2026-01-15T12:00:00Z",
+      "evidence_id": "DEMO-E006"
+    }
+  }
+}
